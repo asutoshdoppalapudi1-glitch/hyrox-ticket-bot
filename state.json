@@ -230,7 +230,7 @@
     "usa": true
   },
   "https://hyrox.com/event/hyrox-incheon/": {
-    "status": "not_on_sale",
+    "status": "on_sale",
     "title": "BYD HYROX Incheon",
     "usa": false
   },
