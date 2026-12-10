@@ -115,7 +115,7 @@
     "usa": false
   },
   "https://hyrox.com/event/hyrox-buenos-aires/": {
-    "status": "not_on_sale",
+    "status": "on_sale",
     "title": "HYROX Buenos Aires",
     "usa": false
   },
@@ -310,7 +310,7 @@
     "usa": false
   },
   "https://hyrox.com/event/hyrox-minneapolis-26-27/": {
-    "status": "not_on_sale",
+    "status": "on_sale",
     "title": "HYROX Minneapolis",
     "usa": true
   },
