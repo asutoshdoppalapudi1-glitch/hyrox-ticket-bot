@@ -14,6 +14,11 @@
     "title": "all inclusive Fitness HYROX Cologne",
     "usa": false
   },
+  "https://hyrox.com/event/bbva-hyrox-leon/": {
+    "status": "not_on_sale",
+    "title": "BBVA HYROX LEON",
+    "usa": false
+  },
   "https://hyrox.com/event/byd-hyrox-osaka/": {
     "status": "on_sale",
     "title": "BYD HYROX Osaka",
@@ -420,6 +425,11 @@
     "usa": false
   },
   "https://hyrox.com/event/hyrox-shanghai-1031/": {
+    "status": "not_on_sale",
+    "title": "ZhongAn HYROX Shanghai",
+    "usa": false
+  },
+  "https://hyrox.com/event/hyrox-shanghai/": {
     "status": "not_on_sale",
     "title": "ZhongAn HYROX Shanghai",
     "usa": false
