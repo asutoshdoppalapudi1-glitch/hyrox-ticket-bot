@@ -39,6 +39,11 @@
     "title": "Fitness First HYROX Frankfurt",
     "usa": false
   },
+  "https://hyrox.com/event/gillette-hyrox-berlin/": {
+    "status": "not_on_sale",
+    "title": "Gillette HYROX Berlin",
+    "usa": false
+  },
   "https://hyrox.com/event/goodlife-hyrox-toronto-26-27/": {
     "status": "on_sale",
     "title": "GoodLife HYROX Toronto",
@@ -493,6 +498,11 @@
     "status": "on_sale",
     "title": "HYROX Youngstars Atlanta",
     "usa": true
+  },
+  "https://hyrox.com/event/hyrox-youngstars-berlin/": {
+    "status": "not_on_sale",
+    "title": "HYROX Youngstars Berlin",
+    "usa": false
   },
   "https://hyrox.com/event/hyrox-youngstars-birmingham/": {
     "status": "on_sale",
